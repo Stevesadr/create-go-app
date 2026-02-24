@@ -98,7 +98,7 @@ go install .
 ## Development
 
 ```bash
-git clone https://github.com/stevesadr/go-project-scaffolding-tool.git
+git clone https://github.com/stevesadr/create-go-app.git
 cd go-project-scaffolding-tool
 go mod tidy
 go install .
